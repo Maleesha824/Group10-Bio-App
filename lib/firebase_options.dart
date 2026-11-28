@@ -56,7 +56,6 @@ class DefaultFirebaseOptions {
     projectId: 'group10-bio-app',
     storageBucket: 'group10-bio-app.firebasestorage.app',
   );
-
   static const FirebaseOptions ios = FirebaseOptions(
     apiKey: 'AIzaSyAe_0T9SoY5USrTOJ7KLd8t6DPEWE8WjI8',
     appId: '1:715899551092:ios:3fcae142efdc1058408021',

@@ -1,9 +1,20 @@
-import 'package:flutter/material.dart';
-import 'package:firebase_core/firebase_core.dart';
 import 'package:firebase_auth/firebase_auth.dart';
+import 'package:firebase_core/firebase_core.dart';
+import 'package:flutter/foundation.dart';
+import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'screens/login_screen.dart';
+
 import 'screens/home_screen.dart';
+import 'screens/login_screen.dart';
+
+const FirebaseOptions _webFirebaseOptions = FirebaseOptions(
+  apiKey: 'AIzaSyBjnANzcSpl9HbfVJHM_Iy1gpAduw7tFGs',
+  authDomain: 'group10-bio-app.firebaseapp.com',
+  projectId: 'group10-bio-app',
+  storageBucket: 'group10-bio-app.firebasestorage.app',
+  messagingSenderId: '715899551092',
+  appId: '1:715899551092:web:66e1d70c6b48f7e6408021',
+);
 
 class AuthStateProvider extends ChangeNotifier {
   bool _isLoading = false;
@@ -56,9 +67,20 @@ class AuthStateProvider extends ChangeNotifier {
   }
 }
 
+Future<void> _initializeFirebaseSafely() async {
+  if (Firebase.apps.isNotEmpty) return;
+
+  if (kIsWeb) {
+    await Firebase.initializeApp(options: _webFirebaseOptions);
+  } else {
+    await Firebase.initializeApp();
+  }
+}
+
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  await Firebase.initializeApp();
+  await _initializeFirebaseSafely();
+
   runApp(
     ChangeNotifierProvider(
       create: (_) => AuthStateProvider(),

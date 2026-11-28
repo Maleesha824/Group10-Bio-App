@@ -61,6 +61,16 @@ flutter:
   uses-material-design: true
   assets:
     - assets/images/Maleesha.jpeg
+    - assets/images/Dewni.jpeg
+    - assets/images/Viraj.jpeg
+    - assets/images/Dilshan.jpeg
+    - assets/images/Janindu.jpeg
+    - assets/images/Hasidha.jpeg
+    - assets/images/Nirman.jpeg
+    - assets/images/Ravindu.jpg
+    - assets/images/Vithusanan.jpeg
+
+
 
   # To add assets to your application, add an assets section, like this:
   # assets:

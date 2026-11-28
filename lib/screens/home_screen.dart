@@ -2,8 +2,16 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
 import '../main.dart';
-import 'login_screen.dart';
+import 'bios/bio_23it0542_viraj.dart';
+import 'bios/bio_23it0543_vithusanan.dart';
+import 'bios/bio_23it0544_nirman.dart';
+import 'bios/bio_23it0545_dewni.dart';
+import 'bios/bio_23it0546_ravindu.dart';
+import 'bios/bio_23it0547_hasidha.dart';
 import 'bios/bio_23it0548_maleesha.dart';
+import 'bios/bio_23it0549_dilshan.dart';
+import 'bios/bio_23it0550_janindu.dart';
+import 'login_screen.dart';
 
 class GroupMemberItem {
   final String studentId;
@@ -26,56 +34,38 @@ class HomeScreen extends StatelessWidget {
     GroupMemberItem(
       studentId: '23IT0542',
       name: 'K K S Viraj',
-      assetImage: null,
-      screenBuilder: () => const _PlaceholderMemberScreen(
-        studentId: '23IT0542',
-        name: 'K K S Viraj',
-      ),
+      assetImage: 'assets/images/Viraj.jpeg',
+      screenBuilder: () => const Bio23IT0542VirajScreen(),
     ),
     GroupMemberItem(
       studentId: '23IT0543',
       name: 'T Vithusanan',
-      assetImage: null,
-      screenBuilder: () => const _PlaceholderMemberScreen(
-        studentId: '23IT0543',
-        name: 'T Vithusanan',
-      ),
+      assetImage: 'assets/images/Vithusanan.jpeg',
+      screenBuilder: () => const Bio23IT0543VithusananScreen(),
     ),
     GroupMemberItem(
       studentId: '23IT0544',
       name: 'W N A Wedikkara',
-      assetImage: null,
-      screenBuilder: () => const _PlaceholderMemberScreen(
-        studentId: '23IT0544',
-        name: 'W N A Wedikkara',
-      ),
+      assetImage: 'assets/images/Nirman.jpeg',
+      screenBuilder: () => const Bio23IT0544NirmanScreen(),
     ),
     GroupMemberItem(
       studentId: '23IT0545',
       name: 'W M M M D C Weerarathna',
-      assetImage: null,
-      screenBuilder: () => const _PlaceholderMemberScreen(
-        studentId: '23IT0545',
-        name: 'W M M M D C Weerarathna',
-      ),
+      assetImage: 'assets/images/Dewni.jpeg',
+      screenBuilder: () => const Bio23IT0545DewniScreen(),
     ),
     GroupMemberItem(
       studentId: '23IT0546',
       name: 'R L Weerasinghe',
-      assetImage: null,
-      screenBuilder: () => const _PlaceholderMemberScreen(
-        studentId: '23IT0546',
-        name: 'R L Weerasinghe',
-      ),
+      assetImage: 'assets/images/Ravindu.jpg',
+      screenBuilder: () => const RavinduBioScreen(),
     ),
     GroupMemberItem(
       studentId: '23IT0547',
       name: 'W A D H D Wickramaarachchi',
-      assetImage: null,
-      screenBuilder: () => const _PlaceholderMemberScreen(
-        studentId: '23IT0547',
-        name: 'W A D H D Wickramaarachchi',
-      ),
+      assetImage: 'assets/images/Hasidha.jpeg',
+      screenBuilder: () => const Bio23IT0547HasidhaScreen(),
     ),
     GroupMemberItem(
       studentId: '23IT0548',
@@ -86,20 +76,14 @@ class HomeScreen extends StatelessWidget {
     GroupMemberItem(
       studentId: '23IT0549',
       name: 'P G G D Wickramapala',
-      assetImage: null,
-      screenBuilder: () => const _PlaceholderMemberScreen(
-        studentId: '23IT0549',
-        name: 'P G G D Wickramapala',
-      ),
+      assetImage: 'assets/images/Dilshan.jpeg',
+      screenBuilder: () => const Bio23IT0549DilshanScreen(),
     ),
     GroupMemberItem(
       studentId: '23IT0550',
       name: 'J C Wijayanayaka',
-      assetImage: null,
-      screenBuilder: () => const _PlaceholderMemberScreen(
-        studentId: '23IT0550',
-        name: 'J C Wijayanayaka',
-      ),
+      assetImage: 'assets/images/Janindu.jpeg',
+      screenBuilder: () => const Bio23IT0550JaninduScreen(),
     ),
   ];
 
@@ -165,26 +149,6 @@ class HomeScreen extends StatelessWidget {
             ),
           );
         },
-      ),
-    );
-  }
-}
-
-class _PlaceholderMemberScreen extends StatelessWidget {
-  final String studentId;
-  final String name;
-
-  const _PlaceholderMemberScreen({required this.studentId, required this.name});
-
-  @override
-  Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(title: Text(name)),
-      body: Center(
-        child: Text(
-          '$name ($studentId)\nBio screen pending integration.',
-          textAlign: TextAlign.center,
-        ),
       ),
     );
   }
