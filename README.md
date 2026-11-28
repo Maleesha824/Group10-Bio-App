@@ -2,7 +2,7 @@
 
 Mobile Communication Assignment – Group 10 (ITUM).
 
-User Name - Admin@gmail.com
+User Name - Admin@gmail.com , 
 Password - admin@12
 
 - **Active Integration Branch:** `bio-integration`
