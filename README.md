@@ -2,6 +2,9 @@
 
 Mobile Communication Assignment – Group 10 (ITUM).
 
+User Name - Admin@gmail.com
+Password - admin@12
+
 - **Active Integration Branch:** `bio-integration`
 - **Members:** `23IT0542` – `23IT0550`
 
@@ -29,3 +32,5 @@ group10_bio_app/
 =======
 └── pubspec.yaml
 >>>>>>> origin/integrated_project
+
+
