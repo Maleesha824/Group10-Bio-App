@@ -1,4 +1,4 @@
-﻿# Group 10 – Bio Profile Mobile App
+# Group 10 – Bio Profile Mobile App
 
 Mobile Communication Assignment – Group 10 (ITUM).
 
@@ -24,4 +24,8 @@ group10_bio_app/
 │       └── bios/                      # Individual member bio screens
 │           ├── bio_23it0548_maleesha.dart
 │           └── bio_23itXXXX_yourname.dart   # Add your bio screen here
+<<<<<<< HEAD
 └── pubspec.yaml
+=======
+└── pubspec.yaml
+>>>>>>> origin/integrated_project
